@@ -1,0 +1,9 @@
+algorithm,clusters_excluding_noise,noise_records,silhouette_excluding_noise,parameters
+K-Means,3,0,0.598,
+K-Medoids,3,0,0.598,
+Agglomerative,3,0,0.593,
+Divisive / Bisecting K-Means,3,0,0.597,
+DBSCAN,3,48,0.681,"eps=0.45, min_samples=8"
+HDBSCAN,2,1,0.549,"min_cluster_size=10, min_samples=5"
+Gaussian Mixture Model,3,0,0.598,
+Spectral Clustering,3,0,0.598,
